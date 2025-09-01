@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<queryResponse last="99" first="0" count="135" type="Devices" responseType="listEntityInstances" requestUrl="https://10.34.130.69/webacs/api/v1/data/Devices?.full=true&amp;amp;amp;.maxResults=1000" rootUrl="https://10.34.130.69/webacs/api/v1/data">
+    <entity dtoType="devicesDTO" type="Devices" url="https://10.34.130.69/webacs/api/v1/data/Devices/2299414">
+        <devicesDTO displayName="2299414" id="2299414">
+          <adminStatus>Managed</adminStatus>
+          <clearedAlarms>0</clearedAlarms>
+          <collectionDetail>&lt;status&gt;&lt;general code="SUCCESS"/&gt;&lt;/status&gt;</collectionDetail>
+          <collectionTime>2018-08-02T22:07:45.633+02:00</collectionTime>
+          <creationTime>2015-08-17T14:14:25.893+02:00</creationTime>
+          <criticalAlarms>0</criticalAlarms>
+          <deviceId>3421314</deviceId>
+          <deviceName>c294-p104-mb01-1.mondigroup.com</deviceName>
+          <deviceType>Cisco Catalyst 29xx Stack-able Ethernet Switch</deviceType>
+          <informationAlarms>0</informationAlarms>
+          <ipAddress>192.168.234.41</ipAddress>
+          <majorAlarms>0</majorAlarms>
+          <managementStatus>MANAGED_AND_SYNCHRONIZED</managementStatus>
+          <manufacturerPartNrs>
+            <manufacturerPartNr>WS-C2960S-48LPS-L</manufacturerPartNr>
+            <manufacturerPartNr>WS-C2960X-48LPS-L</manufacturerPartNr>
+          </manufacturerPartNrs>
+          <minorAlarms>0</minorAlarms>
+          <productFamily>Switches and Hubs</productFamily>
+          <reachability>REACHABLE</reachability>
+          <softwareType>IOS</softwareType>
+          <softwareVersion>15.2(2)E7</softwareVersion>
+          <warningAlarms>0</warningAlarms>
+        </devicesDTO>
+    </entity>
+</queryResponse>
